@@ -1,0 +1,8 @@
+.sun-chart{margin:.45rem 0;display:flex;align-items:center;gap:.8rem;color:var(--muted)}
+.sun-chart svg{width:clamp(135px,19vh,205px);height:auto;flex-shrink:0;touch-action:none;cursor:crosshair;user-select:none;-webkit-user-select:none}
+.sun-chart figcaption{font:12px/1.45 Menlo,monospace;max-width:17ch}
+.sun-chart text{text-anchor:middle;fill:var(--ink);font:10px Menlo,monospace}
+.sun-chart path,.sc-grid circle{fill:none;stroke-linecap:round}
+.sc-grid{stroke:var(--line);stroke-width:.7}.sc-hour{stroke:var(--muted);opacity:.36;stroke-width:.8}.sc-season{stroke:var(--muted);stroke-width:1}
+.sc-day{stroke:#b77423;stroke-width:2.4}.sc-sun{fill:#ffc457;stroke:#513d26;stroke-width:1.4}
+@media(max-height:760px){.shade .essay{padding:5px 0}.shade .solar-controls{margin:.4rem 0;gap:.35rem}.shade .readout{margin-top:5px}.shade .essay>p{margin:.4rem 0}}
